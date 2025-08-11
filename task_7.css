@@ -1,0 +1,100 @@
+h3{
+text-align: center;
+font-style:initial;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+color: blanchedalmond;
+padding: 5px;
+}
+*{
+    margin: 10px;
+    padding: 0;
+    background-color: black;
+    align-items: center;
+}
+
+div{
+    padding: 50px;
+    display: flex;
+    flex-direction:row;
+    justify-content:center;
+    height: 40px;
+    margin-right: 0px;
+
+}
+
+.row{
+    margin: 40px;
+}
+.row1{
+    margin: 40px;
+}
+
+.c1{
+    background-color: rgba(111, 6, 239, 0.479);
+}
+.c2{
+    background-color: rgba(69, 15, 219, 0.734);;
+}
+
+.c3{
+    background-color: rgb(23, 186, 240);
+}
+
+.c4{
+    background-color: rgb(217, 125, 59);
+}
+
+.c5{
+    background-color: rgb(233, 233, 240);
+}
+
+.c6{
+    background-color: rgba(13, 228, 189, 0.652);;
+}
+.c7{
+    background-color: rgba(91, 33, 251, 0.886);;
+}
+
+.c8{
+    background-color: rgba(192, 129, 5, 0.842);
+}
+
+.c9{
+    background-color:rgba(6, 150, 234, 0.744);
+}
+.c10{
+    background-color:rgb(155, 9, 191);
+}
+.c11{
+    background-color:rgb(241, 79, 79);
+}
+.c12{
+    background-color:rgba(235, 53, 53, 0.277);
+}
+.c13{
+    background-color: rgba(110, 0, 244, 0.816);;
+}
+.c14{
+    background-color:rgb(91, 91, 217);
+}
+.c15{
+    background-color:rgb(50, 61, 150);
+}
+.c16{
+    background-color:rgba(236, 10, 10, 0.451);
+}
+.c17{
+    background-color:rgba(103, 103, 6, 0.733);
+}
+.c18{
+    background-color:yellow;
+}
+.c19{
+    background-color:gray;
+}
+.c20{
+    background-color:rgba(63, 207, 23, 0.473);
+}
+.c21{
+    background-color:rgba(233, 70, 6, 0.574);
+}
